@@ -301,7 +301,7 @@ Weights are configurable per use case.
 ### Installation
 
 ```bash
-git clone https://github.com/ChiragS16/IntelliGrant.git
+git clone https://github.com/sudhirg14/IntelliGrant.git
 cd IntelliGrant
 ```
 
@@ -334,18 +334,6 @@ npm install
 npm run dev
 ```
 The dashboard will be available at `http://localhost:5173`.
-
----
-
-## 👥 Team
-
-- **ChiragS16** — Lead Developer
-
-| Name | Role |
-|---|---|
-| *(Your Name)* | *(Your Role)* |
-| *(Team Member 2)* | *(Role)* |
-| *(Team Member 3)* | *(Role)* |
 
 ---
 
